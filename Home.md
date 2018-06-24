@@ -1,1 +1,13 @@
-Welcome to the hotelbook-JavaWeb wiki!
+## 部署注意事项
+
+* Tomcat 版本必须在 9 之上（含）
+
+* 访问地址必须为 http://localhost:8080/hb
+
+* 数据库的密码在 c3p0 的配置文件中自行修改
+
+---
+
+> 原因： cookie 中含有中文字段，在低版本的服务器上似乎不被支持。 
+>
+> 地址因设计原因，有五个字段存存在了写死固定值
